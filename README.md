@@ -58,3 +58,7 @@ I'm happy to demo either.
 Open to remote US roles in AI infrastructure, AI platform, agent operations, platform
 engineering and forward-deployed engineering.
 [kitporath@gmail.com](mailto:kitporath@gmail.com) · [linkedin.com/in/kitporath](https://www.linkedin.com/in/kitporath) · [résumé](https://kitporath.com/resume) · [evidence](https://kitporath.com/evidence)
+
+---
+
+**Open-source tools ([Sovereignty Labs](https://github.com/sovereignty-labs)):** [Hirdforge Workbench](https://github.com/sovereignty-labs/hirdforge-workbench) (parallel AI coding agents in isolated Git worktrees, Go policy gate, scheduled Tomtes, Apache-2.0, zero telemetry) · [Groundly](https://github.com/sovereignty-labs/groundly).
